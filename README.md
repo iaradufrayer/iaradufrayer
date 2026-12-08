@@ -28,7 +28,7 @@ Sou psicóloga com experiência na assistência social (**CRAS**) e na clínica 
 
 ---
 
-Python nos meus cursos de Engenharia de IA.
+Python nos meus cursos de Engenharia de IA e Faculdade de Ciência de Dados.
 
 ---
 
