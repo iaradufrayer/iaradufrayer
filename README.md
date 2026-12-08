@@ -28,7 +28,10 @@ Sou psicóloga com experiência na assistência social (**CRAS**) e na clínica 
 
 ---
 
-### 📫 Vamos nos conectar?
-- 💼 **LinkedIn:** [Adicione aqui o link do seu LinkedIn]
-- 📧 **E-mail:** [Seu e-mail de contato profissional]
+Python nos meus cursos de Engenharia de IA.
 
+---
+
+### 📫 Vamos nos conectar?
+- 💼 **LinkedIn:** [Iara Dufrayer](https://www.linkedin.com/in/iaradufrayer/)
+- 📧 **E-mail:** [iaradufrayer01@gmail.com](mailto:iaradufrayer01@gmail.com)
