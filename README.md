@@ -28,10 +28,11 @@ Sou psicóloga com experiência na assistência social (**CRAS**) e na clínica 
 
 ---
 
-Python nos meus cursos de Engenharia de IA e Faculdade de Ciência de Dados.
+- 🤖 **Agentes de IA na Prática:** Primeiros assistentes e automações desenvolvidos em Python nos meus cursos de Engenharia de IA e na minha faculdade de Ciência de Dados.
 
 ---
 
 ### 📫 Vamos nos conectar?
 - 💼 **LinkedIn:** [Iara Dufrayer](https://www.linkedin.com/in/iaradufrayer/)
 - 📧 **E-mail:** [iaradufrayer01@gmail.com](mailto:iaradufrayer01@gmail.com)
+
