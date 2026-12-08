@@ -24,11 +24,7 @@ Sou psicóloga com experiência na assistência social (**CRAS**) e na clínica 
 ### 🎯 Primeiros projetos que vou construir aqui
 - 📊 **Análise de Vulnerabilidade Social:** Estudo exploratório inicial com dados públicos (Censo SUAS / IBGE) sobre indicadores socioeconômicos.
 - 🧩 **Saúde Mental & Infância/Adolescência:** Análise de dados públicos (DataSUS / PeNSE) sobre bem-estar escolar e comportamento.
-- 🤖 **Agentes de IA na Prática:** Primeiros assistentes e automações desenvolvidos em Python nos meus cursos de Engenharia de IA.
-
----
-
-- 🤖 **Agentes de IA na Prática:** Primeiros assistentes e automações desenvolvidos em Python nos meus cursos de Engenharia de IA e na minha faculdade de Ciência de Dados.
+- 🤖 **Agentes de IA na Prática:** Primeiros assistentes e automações que vou desenvolver em Python nos meus cursos de Engenharia de IA e na minha faculdade de Ciência de Dados.
 
 ---
 
